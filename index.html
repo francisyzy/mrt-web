@@ -3,12 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Map and track: Singapore MRT</title>
+<title>Singapore MRT map vs. actual track alignment</title>
+<meta name="description" content="Scroll through every Singapore MRT line, from the LTA system map to the real track alignment: North-South, East-West, North East, Circle, Downtown and Thomson-East Coast.">
+<link rel="canonical" href="https://SITE_URL/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Map and track: Singapore MRT">
+<meta property="og:title" content="Singapore MRT map vs. actual track alignment">
+<meta property="og:description" content="Scroll through every Singapore MRT line, from the LTA system map to the real track alignment: North-South, East-West, North East, Circle, Downtown and Thomson-East Coast.">
+<meta property="og:url" content="https://SITE_URL/">
+<meta property="og:image" content="https://SITE_URL/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Singapore MRT lines on the LTA system map and on their actual track alignment">
+<meta property="og:locale" content="en_SG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Singapore MRT map vs. actual track alignment">
+<meta name="twitter:description" content="Scroll through every Singapore MRT line, from the LTA system map to the real track alignment: North-South, East-West, North East, Circle, Downtown and Thomson-East Coast.">
+<meta name="twitter:image" content="https://SITE_URL/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Map and track: Singapore MRT",
+ "url":"https://SITE_URL/","inLanguage":"en-SG",
+ "description":"An interactive animation comparing each Singapore MRT line on the LTA system map with its actual track alignment.",
+ "about":[{"@type":"Thing","name":"Mass Rapid Transit (Singapore)"},{"@type":"Place","name":"Singapore"}],
+ "keywords":"Singapore MRT, MRT map, MRT track alignment, North-South Line, East-West Line, North East Line, Circle Line, Downtown Line, Thomson-East Coast Line",
+ "isBasedOn":[{"@type":"Dataset","name":"URA Master Plan 2025 Rail Line and Rail Station layers","url":"https://data.gov.sg"},
+              {"@type":"Dataset","name":"OpenStreetMap","url":"https://www.openstreetmap.org/copyright"}]}
+</script>
 <link rel="stylesheet" href="scroll.css">
 <link rel="stylesheet" href="mode.css">
 </head>
 <body>
 <div class="mode" role="navigation" aria-label="View mode"><a class="on" href="./">Scroll story</a><a href="player.html">Player</a></div>
+<main>
 <section class="hero">
   <p class="kicker">Singapore MRT</p>
   <h1>The map<br><span>and</span> the track</h1>
@@ -37,9 +66,17 @@
      Straight segments, consistent angles and even station spacing make that quick to read.</p>
   <p>The track alignment is shaped by what is on and under the ground: roads, rivers, reservoirs and existing buildings.
      Each view answers a different question.</p>
-  <p class="src">Track geometry: URA Master Plan 2025 Rail Line &amp; Rail Station layers (data.gov.sg).
-     Diagram geometry: LTA MRT system map (lta.gov.sg). Roads: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Animation: <a href="https://animejs.com">anime.js</a>.</p>
+  <h3 class="src-h">Sources</h3>
+  <ul class="sources">
+    <li>Track alignment: <a href="https://data.gov.sg/datasets/d_1c6365f0cad13a77bd79bdbb499131bf/view">Master Plan 2025 Rail Line Layer</a> (URA, data.gov.sg)</li>
+    <li>Station locations: <a href="https://data.gov.sg/datasets/d_2c06c9fe8ae724b5d33efa1f203e2c38/view">Master Plan 2025 Rail Station Layer</a> and <a href="https://data.gov.sg/datasets/d_449ee0cec1f9574f8f34712da6f7456f/view">Rail Station Name Layer</a> (URA, data.gov.sg), under the <a href="https://data.gov.sg/open-data-licence">Singapore Open Data Licence</a></li>
+    <li>System map: <a href="https://www.lta.gov.sg/content/ltagov/en/map/train.html">LTA MRT system map</a> (Land Transport Authority)</li>
+    <li>Roads: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL)</li>
+    <li>Animation: <a href="https://animejs.com">anime.js</a></li>
+  </ul>
 </section>
+</main>
+<noscript><p style="padding:20px">This page needs JavaScript to animate the map. The Player view works the same way.</p></noscript>
 <script type="module" src="scroll.js"></script>
 </body>
 </html>

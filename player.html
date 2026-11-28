@@ -3,8 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The MRT map vs. the real thing</title>
-<meta name="description" content="Singapore's MRT diagram morphing onto the real track alignment.">
+<title>Singapore MRT map vs. track: interactive player</title>
+<meta name="description" content="Switch between the LTA system map and the actual track alignment for each Singapore MRT line, with play, pause and a slider.">
+<link rel="canonical" href="https://SITE_URL/player.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Map and track: Singapore MRT">
+<meta property="og:title" content="Singapore MRT map vs. track: interactive player">
+<meta property="og:description" content="Switch between the LTA system map and the actual track alignment for each Singapore MRT line, with play, pause and a slider.">
+<meta property="og:url" content="https://SITE_URL/player.html">
+<meta property="og:image" content="https://SITE_URL/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Singapore MRT lines on the LTA system map and on their actual track alignment">
+<meta property="og:locale" content="en_SG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Singapore MRT map vs. track: interactive player">
+<meta name="twitter:description" content="Switch between the LTA system map and the actual track alignment for each Singapore MRT line, with play, pause and a slider.">
+<meta name="twitter:image" content="https://SITE_URL/og.png">
+
 <link rel="stylesheet" href="player.css">
 <link rel="stylesheet" href="mode.css">
 </head>
@@ -34,8 +53,14 @@
   <p class="legend">Grey hatched lines: all MRT track in the URA Master Plan, including lines under construction. Beige: expressways and major roads.</p>
 </main>
 <footer>
-  Real geometry: URA Master Plan 2025 Rail Line &amp; Rail Station layers (data.gov.sg, Singapore Open Data Licence).
-  Diagram geometry: LTA MRT system map (lta.gov.sg). Roads: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Animation: <a href="https://animejs.com">anime.js</a>.
+  <h3 class="src-h">Sources</h3>
+  <ul class="sources">
+    <li>Track alignment: <a href="https://data.gov.sg/datasets/d_1c6365f0cad13a77bd79bdbb499131bf/view">Master Plan 2025 Rail Line Layer</a> (URA, data.gov.sg)</li>
+    <li>Station locations: <a href="https://data.gov.sg/datasets/d_2c06c9fe8ae724b5d33efa1f203e2c38/view">Master Plan 2025 Rail Station Layer</a> and <a href="https://data.gov.sg/datasets/d_449ee0cec1f9574f8f34712da6f7456f/view">Rail Station Name Layer</a> (URA, data.gov.sg), under the <a href="https://data.gov.sg/open-data-licence">Singapore Open Data Licence</a></li>
+    <li>System map: <a href="https://www.lta.gov.sg/content/ltagov/en/map/train.html">LTA MRT system map</a> (Land Transport Authority)</li>
+    <li>Roads: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL)</li>
+    <li>Animation: <a href="https://animejs.com">anime.js</a></li>
+  </ul>
 </footer>
 <script type="module" src="player.js"></script>
 </body>

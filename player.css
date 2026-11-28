@@ -36,3 +36,7 @@ footer { padding-bottom:80px }
 #roads path.major { stroke:#dccbae; }
 
 #roadlabels text { fill:#a8936f; font-weight:700; letter-spacing:.06em; paint-order:stroke; stroke:var(--bg); stroke-linejoin:round }
+
+.src-h { font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--mute); margin:1.5em 0 .5em }
+.sources { margin:0; padding-left:1.1em; color:var(--mute); font-size:13px; line-height:1.6 }
+.sources a { color:inherit }
