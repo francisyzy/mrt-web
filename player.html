@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The MRT map vs. the real thing</title>
+<meta name="description" content="Singapore's MRT diagram morphing onto the real track alignment.">
+<link rel="stylesheet" href="player.css">
+<link rel="stylesheet" href="mode.css">
+</head>
+<body>
+<div class="mode" role="navigation" aria-label="View mode"><a href="./">Scroll story</a><a class="on" href="player.html">Player</a></div>
+<header>
+  <h1>The map <span class="vs">and</span> the track</h1>
+  <p class="sub">The LTA system map and the actual track alignment of each MRT line.</p>
+</header>
+<nav id="tabs"></nav>
+<main>
+  <div class="stage">
+    <div id="phase"><span class="a">Official map</span><span class="b">Real alignment</span></div>
+    <svg id="map" preserveAspectRatio="xMidYMid meet">
+      <path id="tracks" />
+      <g id="lines"></g>
+      <g id="stations"></g>
+      <g id="labels"></g>
+    </svg>
+  </div>
+  <div class="controls">
+    <button id="play" aria-label="Play/pause">❚❚</button>
+    <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Morph progress">
+    <button id="flip">Flip</button>
+  </div>
+  <p id="stat"></p>
+  <p class="legend">Grey hatched lines: all MRT track in the URA Master Plan, including lines under construction. Beige: expressways and major roads.</p>
+</main>
+<footer>
+  Real geometry: URA Master Plan 2025 Rail Line &amp; Rail Station layers (data.gov.sg, Singapore Open Data Licence).
+  Diagram geometry: LTA MRT system map (lta.gov.sg). Roads: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Animation: <a href="https://animejs.com">anime.js</a>.
+</footer>
+<script type="module" src="player.js"></script>
+</body>
+</html>

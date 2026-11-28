@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Map and track: Singapore MRT</title>
+<link rel="stylesheet" href="scroll.css">
+<link rel="stylesheet" href="mode.css">
+</head>
+<body>
+<div class="mode" role="navigation" aria-label="View mode"><a class="on" href="./">Scroll story</a><a href="player.html">Player</a></div>
+<section class="hero">
+  <p class="kicker">Singapore MRT</p>
+  <h1>The map<br><span>and</span> the track</h1>
+  <p class="lede">The system map is designed to be easy to read. Scroll to see each line drawn on its actual alignment.</p>
+  <div class="hint">scroll ↓</div>
+</section>
+
+<div id="scroller">
+  <div class="stage">
+    <svg id="map" preserveAspectRatio="xMidYMid meet">
+      <path id="tracks"/>
+      <g id="lines"></g>
+      <g id="stations"></g>
+      <g id="labels"></g>
+    </svg>
+    <div id="card"><div class="meta"><span id="count"></span><span id="phase"></span></div><h3></h3><p></p></div>
+    <div id="legend"><svg viewBox="0 0 34 10"><path d="M0 5H34" stroke="#c7c5bf" stroke-width="1"/><path d="M0 5H34" stroke="#c7c5bf" stroke-width="4" stroke-dasharray=".8 7"/></svg>Rail track (URA Master Plan, incl. lines under construction). Beige: major roads</div>
+    <div id="progress"><i></i></div>
+  </div>
+  <div id="snaps"></div>
+</div>
+
+<section class="outro">
+  <h2>Two views, two jobs</h2>
+  <p>The system map is built for navigation: which line, which direction, where to change.
+     Straight segments, consistent angles and even station spacing make that quick to read.</p>
+  <p>The track alignment is shaped by what is on and under the ground: roads, rivers, reservoirs and existing buildings.
+     Each view answers a different question.</p>
+  <p class="src">Track geometry: URA Master Plan 2025 Rail Line &amp; Rail Station layers (data.gov.sg).
+     Diagram geometry: LTA MRT system map (lta.gov.sg). Roads: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Animation: <a href="https://animejs.com">anime.js</a>.</p>
+</section>
+<script type="module" src="scroll.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+:root { --bg:#fbfaf7; --ink:#1d1d1f; --mute:#77756f; }
+* { box-sizing:border-box }
+html { scroll-snap-type:y proximity }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 -apple-system,Helvetica,Arial,sans-serif; }
+.hero { min-height:100svh; display:flex; flex-direction:column; justify-content:center; padding:24px; max-width:900px; margin:auto; scroll-snap-align:start }
+.kicker { text-transform:uppercase; letter-spacing:.15em; font-weight:700; color:#D42E12; margin:0 }
+h1 { font-size:clamp(44px,13vw,110px); line-height:.95; margin:.2em 0; letter-spacing:-.04em }
+h1 span { color:var(--mute); font-weight:400 }
+.lede { font-size:clamp(18px,4.5vw,24px); color:#444; max-width:30em }
+.hint { margin-top:40px; color:var(--mute); animation:bob 1.6s ease-in-out infinite }
+@keyframes bob { 50% { transform:translateY(8px) } }
+
+#scroller { position:relative }
+.stage { position:sticky; top:0; height:100svh; overflow:hidden }
+#map { position:absolute; inset:0; width:100%; height:100% }
+#progress { position:absolute; left:0; right:0; bottom:0; height:3px; background:#0001 }
+#progress i { display:block; height:100%; width:0; background:var(--ink) }
+#tracks { fill:none; stroke:#c7c5bf; stroke-width:1px; stroke-linejoin:round; stroke-linecap:round; opacity:0 }
+#ties { fill:none; stroke:#c7c5bf; stroke-width:4px; stroke-dasharray:.8 7; opacity:0 }
+#lines path, #stations circle, #tracks, #ties { vector-effect:non-scaling-stroke }
+#legend { position:absolute; left:14px; bottom:max(70px, calc(env(safe-area-inset-bottom) + 64px)); font-size:12px; color:var(--mute); opacity:0; display:flex; align-items:center; gap:8px; pointer-events:none }
+#legend svg { width:34px; height:10px }
+#lines path { fill:none; stroke-width:3.6px; stroke-linecap:round; stroke-linejoin:round }
+#stations circle { fill:#fff; stroke-width:1.3px }
+#labels text { fill:#333; paint-order:stroke; stroke:var(--bg); stroke-linejoin:round }
+
+#card { position:absolute; left:14px; right:14px; top:max(14px, env(safe-area-inset-top)); max-width:400px; z-index:3;
+        background:#fffffff2; border-radius:14px; padding:12px 16px 14px; box-shadow:0 6px 24px #0002;
+        border-left:6px solid var(--c, #1d1d1f) }
+#card .meta { display:flex; justify-content:space-between; font-size:12px; font-weight:700; color:var(--mute);
+              text-transform:uppercase; letter-spacing:.06em }
+#card h3 { margin:2px 0 4px; font-size:20px }
+#card p { margin:0; color:#444; font-size:15px }
+@media (min-width:900px) { #card { left:5vw } }
+
+#snaps { position:absolute; inset:0; pointer-events:none }
+#snaps i { position:absolute; left:0; width:1px; height:1px; scroll-snap-align:start }
+
+.outro { max-width:680px; margin:auto; padding:18svh 22px 14svh; scroll-snap-align:start }
+.outro h2 { font-size:clamp(30px,7vw,48px); letter-spacing:-.03em; margin:0 0 .4em }
+.outro .src { color:var(--mute); font-size:13px; margin-top:3em }
+.outro a { color:inherit }
+
+#roads { opacity:0 }
+#roads path { vector-effect:non-scaling-stroke; fill:none; stroke:#e4d9c6; stroke-linejoin:round; stroke-linecap:round }
+#roads path.major { stroke:#dccbae; stroke-width:1.8px }
+#roads path.minor { stroke-width:.7px }
+#roadlabels text { fill:#a8936f; font-weight:700; letter-spacing:.06em; paint-order:stroke; stroke:var(--bg); stroke-linejoin:round }
